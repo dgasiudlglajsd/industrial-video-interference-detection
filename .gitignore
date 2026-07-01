@@ -1,0 +1,35 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local outputs and temp checks
+tmp_check_images/
+tmp_check_video/
+stream_results/
+
+# Generated result artifacts
+app_results/
+*.csv
+*.png
+*.jpg
+*.jpeg
+
+# Large local test assets
+*.mp4
+
+# Keep a minimal public demo set
+!assets/samples/stripe_sample.png
+!assets/samples/snowflake_sample.png
